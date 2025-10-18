@@ -2,6 +2,16 @@ apply plugin: "com.android.application"
 apply plugin: "org.jetbrains.kotlin.android"
 apply plugin: "com.facebook.react"
 
+project.ext.envConfigFiles = [
+    release: ".env.dev",
+    debug: ".env.dev",
+    devdebug: ".env.dev",
+    devrelease: ".env.dev",
+    livedebug: ".env.live",
+    liverelease: ".env.live",
+]
+apply from: project(':react-native-config').projectDir.getPath() + "/dotenv.gradle"
+
 /**
  * This is the configuration block to customize your React Native Android app.
  * By default you don't need to apply any configuration, just uncomment the lines you need.
@@ -76,6 +86,26 @@ android {
     ndkVersion rootProject.ext.ndkVersion
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
+
+    flavorDimensions "default"
+    productFlavors {
+        dev {
+            minSdkVersion rootProject.ext.minSdkVersion
+            applicationId "com.envswitching.dev"
+            targetSdkVersion rootProject.ext.targetSdkVersion
+            resValue "string", "build_config_package", "com.envswitching"
+            versionCode 1
+            versionName "1.0"
+        }
+        live {
+            minSdkVersion rootProject.ext.minSdkVersion
+            applicationId "com.envswitching.live"
+            targetSdkVersion rootProject.ext.targetSdkVersion
+            resValue "string", "build_config_package", "com.envswitching" 
+            versionCode 1 
+            versionName "1.0"
+        }
+    }
 
     namespace "com.envswitching"
     defaultConfig {

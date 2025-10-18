@@ -7,23 +7,43 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0C80B921A6F3F58F76C31292 /* libPods-EnvSwitching.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-EnvSwitching.a */; };
+		0738C860EFC52D2CA8A51A6A /* libPods-EnvSwitchingCommonPods-EnvSwitching Live.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 11DE683AC7D4BBF5A06F17DC /* libPods-EnvSwitchingCommonPods-EnvSwitching Live.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		226D7EB82EA41D7A0007FDEC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		226D7EBC2EA41D7A0007FDEC /* Config.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3119D278172949849A2CF482 /* Config.xcconfig */; };
+		226D7EBD2EA41D7A0007FDEC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		226D7EBE2EA41D7A0007FDEC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		226D7EBF2EA41D7A0007FDEC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		226D7ECB2EA41D860007FDEC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		226D7ECF2EA41D860007FDEC /* Config.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3119D278172949849A2CF482 /* Config.xcconfig */; };
+		226D7ED02EA41D860007FDEC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		226D7ED12EA41D860007FDEC /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		226D7ED22EA41D860007FDEC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		69FFA316FA94C46609E4D2D0 /* libPods-EnvSwitchingCommonPods-EnvSwitching Dev.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 50CD4DE1A58B678B64C00616 /* libPods-EnvSwitchingCommonPods-EnvSwitching Dev.a */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		956EF04D6A45470C8DA3E21C /* Config.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3119D278172949849A2CF482 /* Config.xcconfig */; };
 		98E88DD2D35A3854638C30BF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		11DE683AC7D4BBF5A06F17DC /* libPods-EnvSwitchingCommonPods-EnvSwitching Live.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-EnvSwitchingCommonPods-EnvSwitching Live.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07F961A680F5B00A75B9A /* EnvSwitching.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EnvSwitching.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = EnvSwitching/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = EnvSwitching/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = EnvSwitching/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		3B4392A12AC88292D35C810B /* Pods-EnvSwitching.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EnvSwitching.debug.xcconfig"; path = "Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching.debug.xcconfig"; sourceTree = "<group>"; };
-		5709B34CF0A7D63546082F79 /* Pods-EnvSwitching.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EnvSwitching.release.xcconfig"; path = "Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching.release.xcconfig"; sourceTree = "<group>"; };
-		5DCACB8F33CDC322A6C60F78 /* libPods-EnvSwitching.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-EnvSwitching.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		226D7EC62EA41D7A0007FDEC /* EnvSwitching Dev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "EnvSwitching Dev.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		226D7EC72EA41D7B0007FDEC /* EnvSwitching Dev-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "EnvSwitching Dev-Info.plist"; path = "/Users/siddhantgoyal/ReactNative/EnvSwitching/ios/EnvSwitching Dev-Info.plist"; sourceTree = "<absolute>"; };
+		226D7ED92EA41D860007FDEC /* EnvSwitching Live.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "EnvSwitching Live.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		226D7EDA2EA41D860007FDEC /* EnvSwitching Live-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "EnvSwitching Live-Info.plist"; path = "/Users/siddhantgoyal/ReactNative/EnvSwitching/ios/EnvSwitching Live-Info.plist"; sourceTree = "<absolute>"; };
+		2F3551E9E175058B45A953BB /* Pods-EnvSwitchingCommonPods-EnvSwitching Live.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EnvSwitchingCommonPods-EnvSwitching Live.debug.xcconfig"; path = "Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live.debug.xcconfig"; sourceTree = "<group>"; };
+		3119D278172949849A2CF482 /* Config.xcconfig */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		50CD4DE1A58B678B64C00616 /* libPods-EnvSwitchingCommonPods-EnvSwitching Dev.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-EnvSwitchingCommonPods-EnvSwitching Dev.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = EnvSwitching/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = EnvSwitching/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8AA65DFEBDDC8125D6ED16CC /* Pods-EnvSwitchingCommonPods-EnvSwitching Dev.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EnvSwitchingCommonPods-EnvSwitching Dev.debug.xcconfig"; path = "Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev.debug.xcconfig"; sourceTree = "<group>"; };
+		AF456A3564FD230AFCF16C4E /* Pods-EnvSwitchingCommonPods-EnvSwitching Dev.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EnvSwitchingCommonPods-EnvSwitching Dev.release.xcconfig"; path = "Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev.release.xcconfig"; sourceTree = "<group>"; };
+		B11ED5821E3B227DAB6703FE /* Pods-EnvSwitchingCommonPods-EnvSwitching Live.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-EnvSwitchingCommonPods-EnvSwitching Live.release.xcconfig"; path = "Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live.release.xcconfig"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -32,7 +52,22 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C80B921A6F3F58F76C31292 /* libPods-EnvSwitching.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		226D7EB92EA41D7A0007FDEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69FFA316FA94C46609E4D2D0 /* libPods-EnvSwitchingCommonPods-EnvSwitching Dev.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		226D7ECC2EA41D860007FDEC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0738C860EFC52D2CA8A51A6A /* libPods-EnvSwitchingCommonPods-EnvSwitching Live.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -55,7 +90,8 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				5DCACB8F33CDC322A6C60F78 /* libPods-EnvSwitching.a */,
+				50CD4DE1A58B678B64C00616 /* libPods-EnvSwitchingCommonPods-EnvSwitching Dev.a */,
+				11DE683AC7D4BBF5A06F17DC /* libPods-EnvSwitchingCommonPods-EnvSwitching Live.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -70,11 +106,14 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				3119D278172949849A2CF482 /* Config.xcconfig */,
 				13B07FAE1A68108700A75B9A /* EnvSwitching */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				226D7EC72EA41D7B0007FDEC /* EnvSwitching Dev-Info.plist */,
+				226D7EDA2EA41D860007FDEC /* EnvSwitching Live-Info.plist */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -85,6 +124,8 @@
 			isa = PBXGroup;
 			children = (
 				13B07F961A680F5B00A75B9A /* EnvSwitching.app */,
+				226D7EC62EA41D7A0007FDEC /* EnvSwitching Dev.app */,
+				226D7ED92EA41D860007FDEC /* EnvSwitching Live.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -92,8 +133,10 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				3B4392A12AC88292D35C810B /* Pods-EnvSwitching.debug.xcconfig */,
-				5709B34CF0A7D63546082F79 /* Pods-EnvSwitching.release.xcconfig */,
+				8AA65DFEBDDC8125D6ED16CC /* Pods-EnvSwitchingCommonPods-EnvSwitching Dev.debug.xcconfig */,
+				AF456A3564FD230AFCF16C4E /* Pods-EnvSwitchingCommonPods-EnvSwitching Dev.release.xcconfig */,
+				2F3551E9E175058B45A953BB /* Pods-EnvSwitchingCommonPods-EnvSwitching Live.debug.xcconfig */,
+				B11ED5821E3B227DAB6703FE /* Pods-EnvSwitchingCommonPods-EnvSwitching Live.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -105,13 +148,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "EnvSwitching" */;
 			buildPhases = (
-				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
-				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -120,6 +160,48 @@
 			name = EnvSwitching;
 			productName = EnvSwitching;
 			productReference = 13B07F961A680F5B00A75B9A /* EnvSwitching.app */;
+			productType = "com.apple.product-type.application";
+		};
+		226D7EB52EA41D7A0007FDEC /* EnvSwitching Dev */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 226D7EC32EA41D7A0007FDEC /* Build configuration list for PBXNativeTarget "EnvSwitching Dev" */;
+			buildPhases = (
+				226D7EB62EA41D7A0007FDEC /* [CP] Check Pods Manifest.lock */,
+				226D7EB72EA41D7A0007FDEC /* Sources */,
+				226D7EB92EA41D7A0007FDEC /* Frameworks */,
+				226D7EBB2EA41D7A0007FDEC /* Resources */,
+				226D7EC02EA41D7A0007FDEC /* Bundle React Native code and images */,
+				226D7EC12EA41D7A0007FDEC /* [CP] Embed Pods Frameworks */,
+				226D7EC22EA41D7A0007FDEC /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "EnvSwitching Dev";
+			productName = EnvSwitching;
+			productReference = 226D7EC62EA41D7A0007FDEC /* EnvSwitching Dev.app */;
+			productType = "com.apple.product-type.application";
+		};
+		226D7EC82EA41D860007FDEC /* EnvSwitching Live */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 226D7ED62EA41D860007FDEC /* Build configuration list for PBXNativeTarget "EnvSwitching Live" */;
+			buildPhases = (
+				226D7EC92EA41D860007FDEC /* [CP] Check Pods Manifest.lock */,
+				226D7ECA2EA41D860007FDEC /* Sources */,
+				226D7ECC2EA41D860007FDEC /* Frameworks */,
+				226D7ECE2EA41D860007FDEC /* Resources */,
+				226D7ED32EA41D860007FDEC /* Bundle React Native code and images */,
+				226D7ED42EA41D860007FDEC /* [CP] Embed Pods Frameworks */,
+				226D7ED52EA41D860007FDEC /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "EnvSwitching Live";
+			productName = EnvSwitching;
+			productReference = 226D7ED92EA41D860007FDEC /* EnvSwitching Live.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -149,6 +231,8 @@
 			projectRoot = "";
 			targets = (
 				13B07F861A680F5B00A75B9A /* EnvSwitching */,
+				226D7EB52EA41D7A0007FDEC /* EnvSwitching Dev */,
+				226D7EC82EA41D860007FDEC /* EnvSwitching Live */,
 			);
 		};
 /* End PBXProject section */
@@ -158,9 +242,32 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				956EF04D6A45470C8DA3E21C /* Config.xcconfig in Resources */,
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				98E88DD2D35A3854638C30BF /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		226D7EBB2EA41D7A0007FDEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				226D7EBC2EA41D7A0007FDEC /* Config.xcconfig in Resources */,
+				226D7EBD2EA41D7A0007FDEC /* LaunchScreen.storyboard in Resources */,
+				226D7EBE2EA41D7A0007FDEC /* Images.xcassets in Resources */,
+				226D7EBF2EA41D7A0007FDEC /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		226D7ECE2EA41D860007FDEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				226D7ECF2EA41D860007FDEC /* Config.xcconfig in Resources */,
+				226D7ED02EA41D860007FDEC /* LaunchScreen.storyboard in Resources */,
+				226D7ED12EA41D860007FDEC /* Images.xcassets in Resources */,
+				226D7ED22EA41D860007FDEC /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -183,24 +290,7 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
 		};
-		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+		226D7EB62EA41D7A0007FDEC /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -215,28 +305,149 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-EnvSwitching-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
+		226D7EC02EA41D7A0007FDEC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		226D7EC12EA41D7A0007FDEC /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching-resources-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			name = "[CP] Copy Pods Resources";
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching-resources-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-EnvSwitching/Pods-EnvSwitching-resources.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		226D7EC22EA41D7A0007FDEC /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Dev/Pods-EnvSwitchingCommonPods-EnvSwitching Dev-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		226D7EC92EA41D860007FDEC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-EnvSwitchingCommonPods-EnvSwitching Live-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		226D7ED32EA41D860007FDEC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		226D7ED42EA41D860007FDEC /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		226D7ED52EA41D860007FDEC /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-EnvSwitchingCommonPods-EnvSwitching Live/Pods-EnvSwitchingCommonPods-EnvSwitching Live-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -250,12 +461,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		226D7EB72EA41D7A0007FDEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				226D7EB82EA41D7A0007FDEC /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		226D7ECA2EA41D860007FDEC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				226D7ECB2EA41D860007FDEC /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-EnvSwitching.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -283,7 +509,6 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-EnvSwitching.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -307,8 +532,121 @@
 			};
 			name = Release;
 		};
+		226D7EC42EA41D7A0007FDEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8AA65DFEBDDC8125D6ED16CC /* Pods-EnvSwitchingCommonPods-EnvSwitching Dev.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = "EnvSwitching Dev-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "EnvSwitching Dev";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		226D7EC52EA41D7A0007FDEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF456A3564FD230AFCF16C4E /* Pods-EnvSwitchingCommonPods-EnvSwitching Dev.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "EnvSwitching Dev-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "EnvSwitching Dev";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		226D7ED72EA41D860007FDEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2F3551E9E175058B45A953BB /* Pods-EnvSwitchingCommonPods-EnvSwitching Live.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = "EnvSwitching Live-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "EnvSwitching Live";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		226D7ED82EA41D860007FDEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B11ED5821E3B227DAB6703FE /* Pods-EnvSwitchingCommonPods-EnvSwitching Live.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = "EnvSwitching Live-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "EnvSwitching Live";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
 		83CBBA201A601CBA00E9B192 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3119D278172949849A2CF482 /* Config.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
@@ -376,10 +714,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
@@ -389,6 +724,7 @@
 		};
 		83CBBA211A601CBA00E9B192 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3119D278172949849A2CF482 /* Config.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
@@ -448,10 +784,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
@@ -467,6 +800,24 @@
 			buildConfigurations = (
 				13B07F941A680F5B00A75B9A /* Debug */,
 				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		226D7EC32EA41D7A0007FDEC /* Build configuration list for PBXNativeTarget "EnvSwitching Dev" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				226D7EC42EA41D7A0007FDEC /* Debug */,
+				226D7EC52EA41D7A0007FDEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		226D7ED62EA41D860007FDEC /* Build configuration list for PBXNativeTarget "EnvSwitching Live" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				226D7ED72EA41D860007FDEC /* Debug */,
+				226D7ED82EA41D860007FDEC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
